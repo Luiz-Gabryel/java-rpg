@@ -1,2 +1,3 @@
-# java-practice
-This repository is for Java practice
+# java-rpg
+This repository is for Java Game
+
