@@ -4,17 +4,9 @@ import game.model.Player;
 
 public class Main {
     public static void main(String[] args) {
-        Player Player = new Player();
-        System.out.println(Player.hello());
+        Player jogador1 = new Player("Aster", 17, "Human");
     }
 }
 
 
-/*
-   ===== Teste encapsulation =====
 
-  import exercises.exercise_1.Pacote1.Pacote1;
-  Pacote1 Player = new Pacote1();
-  System.out.println(Player.titulo);
-
- */
