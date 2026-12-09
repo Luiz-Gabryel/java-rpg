@@ -1,0 +1,22 @@
+# Compilação e build
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Arquivos do IntelliJ
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Keys e arquivos locais
+.env
+*.log
+.DS_Store
